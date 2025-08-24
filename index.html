@@ -1,0 +1,26 @@
+<html>
+<body>
+    
+   <h2> Média de notas Web I </h2>
+   Primeira nota <input id="nota1" type="number"> <br/>
+   Segunda nota  <input id="nota2" type="number"> <br/>
+
+   <button onclick="media()">Calcular Média</button>
+
+   <script> 
+      function media(){
+         var nota1 = parseFloat(document.getElementById("nota1").value);
+         var nota2 = parseFloat(document.getElementById("nota2").value);
+
+         var media = (nota1 + nota2)/2 ;
+
+         iff(media >= 7) {
+                alert(Parabens, aprovado! Media "+media);
+         } else {
+              alert("Reprovado!");
+         }
+      }
+   </script>
+</body>
+     <strong> Feito por Beatriz Santos Silva </strong>
+</html>
